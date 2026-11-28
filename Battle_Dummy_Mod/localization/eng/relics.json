@@ -1,0 +1,11 @@
+{
+  "BATTLE_DUMMY_MOD-ACTIVE_SKULL.description": "At the start of each combat, ALL players [gold]Upgrade[/gold] [blue]2[/blue] random cards in their [gold]Draw Pile[/gold] for the rest of combat.",
+  "BATTLE_DUMMY_MOD-ACTIVE_SKULL.flavor": "Activated by Orobas, now as menacing as you... kind of",
+  "BATTLE_DUMMY_MOD-ACTIVE_SKULL.title": "Active Skull",
+  
+  "BATTLE_DUMMY_MOD-BATTLEWORN_SKULL.description": "At the start of each combat, ALL players [gold]Upgrade[/gold] [blue]1[/blue] random card in their [gold]Draw Pile[/gold] for the rest of combat.",
+  "BATTLE_DUMMY_MOD-BATTLEWORN_SKULL.flavor": "A skull from a fellow dummy, charged with a new purpose",
+  "BATTLE_DUMMY_MOD-BATTLEWORN_SKULL.title": "Battleworn Skull",
+
+  "SEA_GLASS.BATTLE_DUMMY_MOD.title": "Dummy Glass"
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://1xksb3s2c30i"]
+
+[ext_resource type="Texture2D" uid="uid://kk1hl1gfa3ug" path="res://Battle_Dummy_Mod/images/charui/character_icon_dummy.png" id="1_h04ym"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterIconDummy" type="Sprite2D" parent="."]
+position = Vector2(6, -24)
+texture = ExtResource("1_h04ym")
+mouse_filter = 2

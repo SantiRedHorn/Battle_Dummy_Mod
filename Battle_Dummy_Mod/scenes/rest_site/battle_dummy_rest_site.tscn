@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://eg7mhcvynsk2"]
+
+[ext_resource type="Texture2D" uid="uid://k6n5drjaulfy" path="res://Battle_Dummy_Mod/images/characters/battle_dummy.png" id="1_dljn2"]
+[ext_resource type="Script" uid="uid://b64aobp5wi2hq" path="res://src/Core/Nodes/RestSite/NRestSiteCharacter.cs" id="2_eok0h"]
+[ext_resource type="PackedScene" uid="uid://bgy88bk44xxvk" path="res://scenes/ui/selection_reticle.tscn" id="3_cawfr"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ut4f4"]
+
+[node name="BattleDummyRestSite" type="Node2D"]
+position = Vector2(-2, 42)
+scale = Vector2(0.760006, 0.760006)
+script = ExtResource("2_eok0h")
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(9, -142.00002)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_dljn2")
+
+[node name="ControlRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 68.4205
+offset_top = -9.21045
+offset_right = 68.4205
+offset_bottom = -9.21045
+
+[node name="SelectionReticle" parent="ControlRoot" instance=ExtResource("3_cawfr")]
+unique_name_in_owner = true
+offset_left = -294.629
+offset_top = -409.523
+offset_right = 100.371
+offset_bottom = 280.477
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -302.629
+offset_top = -410.523
+offset_right = 102.371
+offset_bottom = 284.477
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 44.7365
+offset_top = -313.155
+offset_right = 44.7365
+offset_bottom = -313.155
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -218.419
+offset_top = -315.787
+offset_right = -218.419
+offset_bottom = -315.787

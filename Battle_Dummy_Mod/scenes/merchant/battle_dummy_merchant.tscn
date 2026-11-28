@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dibq0ywttmtg3"]
+
+[ext_resource type="Texture2D" uid="uid://k6n5drjaulfy" path="res://Battle_Dummy_Mod/images/characters/battle_dummy.png" id="1_e7fsu"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Visuals" type="Sprite2D" parent="."]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_e7fsu")

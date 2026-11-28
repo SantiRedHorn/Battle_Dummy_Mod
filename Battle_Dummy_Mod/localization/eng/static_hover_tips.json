@@ -1,0 +1,6 @@
+{
+  "BATTLE_DUMMY_MOD-SWAP_DYNAMIC.title": "Swap",
+  "BATTLE_DUMMY_MOD-SWAP_DYNAMIC.description": "Choose 2 players to [gold]Swap[/gold] {Swap:diff()} card{Swap:plural:|s}",
+  "BATTLE_DUMMY_MOD-SWAP.title": "Swap",
+  "BATTLE_DUMMY_MOD-SWAP.description": "Choose 2 players to [gold]Swap[/gold] cards"
+}

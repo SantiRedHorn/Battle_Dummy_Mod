@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Battle_Dummy_Mod", "Battle_Dummy_Mod.csproj", "{EA549798-A598-4886-A103-48EB37E45283}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA549798-A598-4886-A103-48EB37E45283}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA549798-A598-4886-A103-48EB37E45283}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA549798-A598-4886-A103-48EB37E45283}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{EA549798-A598-4886-A103-48EB37E45283}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{EA549798-A598-4886-A103-48EB37E45283}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{EA549798-A598-4886-A103-48EB37E45283}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,18 @@
+{
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.aromaPrinciple": "[sine][red]NONE WILL DEFEAT ME! HUMILIATION FOR THOSE WHO TRY[/red][/sine]",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.banter.alive.endTurnPing": "[sine]BZZZT! HURRY UP![/sine]",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.banter.dead.endTurnPing": ">.<",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.bestiaryQuote": "I HAVE NOT KILLED THIS THING YET",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.cardsModifierDescription": "Dummy cards will now appear in rewards and shops.",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.cardsModifierTitle": "Dummy Cards",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.description": "A helpful dummy provided by Neow.\nToo weak to ascend alone, though an irreplaceable ally.",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.eventDeathPrevention": "[sine]YOU CAN'T KILL ME, DUMMY[/sine]",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.goldMonologue": "[sine]BZZZT! WEALTH ACQUIRED[/sine]",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.possessiveAdjective": "its",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.pronounObject": "it",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.pronounPossessive": "its",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.pronounSubject": "it",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.title": "The Battle Dummy",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.shortTitle": "Dummy",
+  "BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.titleObject": "The Battle Dummy"
+}

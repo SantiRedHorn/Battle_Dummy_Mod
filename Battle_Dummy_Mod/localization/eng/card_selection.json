@@ -1,0 +1,4 @@
+﻿{
+  "BATTLE_DUMMY_MOD-TO_SWAP": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Swap[/gold].",
+  "BATTLE_DUMMY_MOD-SWAPPER": "Choose 2 players to [gold]Swap[/gold] {Amount:plural:a card|[blue]{}[/blue] cards}."
+}
