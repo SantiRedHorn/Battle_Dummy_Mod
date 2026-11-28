@@ -9,6 +9,7 @@ using System.Diagnostics;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Hooks;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Cards;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Powers;
+using MegaCrit.Sts2.Core.Extensions;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Platform;
@@ -62,11 +63,9 @@ public static class SwapCmd
                 ((StringVar) cards[j].DynamicVars["Player"]).StringValue = PlatformUtil.GetPlayerName(RunManager.Instance.NetService.Platform, allies[j].NetId);
             }
             
-            int i = 0;
             foreach (CardModel card5 in await CardSelectCmd.FromSimpleGrid(choiceContext, cards, swapper, prefs1))
             {
-                swapChoices[i] = allies[card5.Title[7]-1]; // card.Title[7] always returns a number between 1-4, so -1 to get indexes 0-3
-                i += 1;
+                swapChoices.Add(allies[cards.IndexOf(card5)]); // card.Title[7] always returns a number between 1-4, so -1 to get indexes 0-3
             }
         } else if (allies.Count == 4) //if there are exactly 4 players, same as 3 but slightly diff code [yes this is bad coding just let it slide ok]
         {  
@@ -82,11 +81,9 @@ public static class SwapCmd
                 ((StringVar) cards[j].DynamicVars["Player"]).StringValue = PlatformUtil.GetPlayerName(RunManager.Instance.NetService.Platform, allies[j].NetId);
             }
             
-            int i = 0;
             foreach (CardModel card in await CardSelectCmd.FromSimpleGrid(choiceContext, cards, swapper, prefs1))
             {
-                swapChoices[i] = allies[card.Title[7]-1]; // card.Title[7] always returns a number between 1-4, so -1 to get indexes 0-3
-                i += 1;
+                swapChoices.Add(allies[cards.IndexOf(card)]); // card.Title[7] always returns a number between 1-4, so -1 to get indexes 0-3
             }
         } else 
         {
