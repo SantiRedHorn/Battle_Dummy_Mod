@@ -1,5 +1,4 @@
-﻿using System.Diagnostics;
-using Battle_Dummy_Mod.Battle_Dummy_ModCode.Commands;
+﻿using Battle_Dummy_Mod.Battle_Dummy_ModCode.Commands;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
@@ -8,8 +7,6 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Runs;
 
 namespace Battle_Dummy_Mod.Battle_Dummy_ModCode.Powers;
-
-/// <summary>Known bug: if multiple players have this power, it multiplies the swaps by players that have this power</summary>
 
 public class HandsOnLearningPower : Battle_Dummy_ModPower
 {
@@ -23,12 +20,11 @@ public class HandsOnLearningPower : Battle_Dummy_ModPower
     
     public override async Task AfterPlayerTurnStartLate(PlayerChoiceContext choiceContext, Player player)
     {
-        Debug.Assert(Owner.CombatState != null);
+        if(Owner.CombatState == null) return;
         List<Player> allies = Owner.CombatState.Players.Where(c => c.Creature.IsAlive).ToList();
-        if (player != allies.Last())
+        if (player != allies.Last() || allies.Count == 0)
             return;
         MainFile.Logger.Info($"Player turn: {player.NetId}");
-        MainFile.Logger.Info("Before triggering swap");
         List<Player> allies1 = new ();
         foreach (Player p in allies)
         {
@@ -39,23 +35,21 @@ public class HandsOnLearningPower : Battle_Dummy_ModPower
                 MainFile.Logger.Info($"Adding player: {p.NetId}");
             }
         }
-        foreach (Player swappee in allies1)
+        Player? thisPlayer = allies1.FirstOrDefault(p=> p.Creature == Owner);
+        if (thisPlayer == null) return;
+        MainFile.Logger.Info("Before triggering swap");
+        if (thisPlayer == player) //this looks confusing, but it's checking if the list player is the player who owns the power.
         {
-            MainFile.Logger.Info($"Swapping triggering for player {swappee.NetId}");
-            if (swappee == player)
-            {
-                MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {swappee.NetId}");
-                await SwapCmd.Swap(choiceContext, swappee, Amount, this); //custom code -> SwapCmd.cs
-                MainFile.Logger.Info("Done awaiting Swap player-owner");
-            }
-            else
-            {
-                MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {swappee.NetId}");
-                BranchingPlayerChoiceContext swappeeBranch =
-                    new BranchingPlayerChoiceContext(RunManager.Instance.NetService.NetId, choiceContext);
-                await swappeeBranch.AssignTaskAndWaitForPauseOrCompletion(SwapCmd.Swap(swappeeBranch, swappee, Amount, this));
-                MainFile.Logger.Info("Done awaiting Swap non-owner");
-            }
+            MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {thisPlayer.NetId}");
+            await SwapCmd.Swap(choiceContext, thisPlayer, Amount, this); //custom code -> SwapCmd.cs
+            MainFile.Logger.Info("Done awaiting Swap player-owner");
+        }
+        else //if this player somehow isn't the owner, but is still going to be called... probably dont need it..? but I wouldnt remove it to be safe
+        {
+            MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {thisPlayer.NetId}");
+            BranchingPlayerChoiceContext swappeeBranch = new BranchingPlayerChoiceContext(RunManager.Instance.NetService.NetId, choiceContext);
+            await swappeeBranch.AssignTaskAndWaitForPauseOrCompletion(SwapCmd.Swap(swappeeBranch, thisPlayer, Amount, this));
+            MainFile.Logger.Info("Done awaiting Swap non-owner");
         }
         MainFile.Logger.Info("After Swap occurred");
     }
