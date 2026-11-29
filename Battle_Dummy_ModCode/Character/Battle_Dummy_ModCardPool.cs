@@ -28,7 +28,7 @@ public class Battle_Dummy_ModCardPool : CustomCardPoolModel
     }*/
 
     //Color of small card icons
-    public override Color DeckEntryCardColor => new("BD9146");
+    public override Color DeckEntryCardColor => new("6D4C41");
 
     public override bool IsColorless => false;
 }

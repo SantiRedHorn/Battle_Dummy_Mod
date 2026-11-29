@@ -38,7 +38,7 @@ public static class SwapCmd
         List<Player> allies = combatState.Players.Where(c => c.Creature.IsAlive && //get all living players, including self, that can swap
                                                              PileType.Hand.GetPile(c).Cards.Count >= amount).ToList();
         MainFile.Logger.Info($"Ally list length: {allies.Count}");
-        List<Player> swapChoices = new ();          
+        List<Player> swapChoices = new ();
         Debug.Assert(allies != null, nameof(allies) + " != null");
         
         if (allies.Count < 2) //if there are not enough players WITH ENOUGH cards in hand to swap, end swap here with 0 cards swapped
@@ -98,7 +98,7 @@ public static class SwapCmd
         
         CardSelectorPrefs prefs2 = new CardSelectorPrefs(new LocString("card_selection", "BATTLE_DUMMY_MOD-TO_SWAP"), Decimal.ToInt32(amount));
         
-        foreach (Player? swappee in swapChoices)
+        foreach (Player swappee in swapChoices)
         {
             if (swappee == swapper)
             {
@@ -120,6 +120,7 @@ public static class SwapCmd
         async Task DoSwapStuff(PlayerChoiceContext contextOfThisPlayer, Player playerToSwapWith, Player playerWhoInitiatedSwap)
         {
             MainFile.Logger.Info("Do swap stuff just triggered");
+            Debug.Assert(source != null, nameof(source) + " != null");
             foreach (CardModel card6 in await CardSelectCmd.FromHand(contextOfThisPlayer, playerToSwapWith, prefs2, null, source))
             {
                 if(playerWhoInitiatedSwap.Creature.HasPower<TradeEvolutionPower>())

@@ -1,9 +1,11 @@
-﻿using Battle_Dummy_Mod.Battle_Dummy_ModCode.Commands;
+﻿using System.Diagnostics;
+using Battle_Dummy_Mod.Battle_Dummy_ModCode.Commands;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Runs;
 
 namespace Battle_Dummy_Mod.Battle_Dummy_ModCode.Powers;
 
@@ -19,10 +21,35 @@ public class HandsOnLearningPower : Battle_Dummy_ModPower
     
     public override async Task AfterPlayerTurnStartLate(PlayerChoiceContext choiceContext, Player player)
     {
-        if (player != Owner.Player)
+        Debug.Assert(Owner.CombatState != null);
+        List<Player> allies = Owner.CombatState.Players.Where(c => c.Creature.IsAlive).ToList();
+        if (player != allies.Last())
             return;
         MainFile.Logger.Info("Before triggering swap");
-        await SwapCmd.Swap(choiceContext, player, Amount, this); //custom code -> SwapCmd.cs
+        List<Player> allies1 = new ();
+        foreach (Player p in allies)
+        {
+            if (p.Creature.HasPower<TradeEvolutionPower>())
+            {
+                allies1.Add(p);
+            }
+        }
+        foreach (Player swappee in allies1)
+        {
+            if (swappee == player)
+            {
+                await SwapCmd.Swap(choiceContext, swappee, Amount, this); //custom code -> SwapCmd.cs
+                MainFile.Logger.Info("Done awaiting Swap player-owner");
+            }
+            else
+            {
+                MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {swappee.NetId}");
+                BranchingPlayerChoiceContext swappeeBranch =
+                    new BranchingPlayerChoiceContext(RunManager.Instance.NetService.NetId, choiceContext);
+                await swappeeBranch.AssignTaskAndWaitForPauseOrCompletion(SwapCmd.Swap(swappeeBranch, swappee, Amount, this));
+                MainFile.Logger.Info("Done awaiting Swap non-owner");
+            }
+        }
         MainFile.Logger.Info("After Swap occurred");
     }
 
