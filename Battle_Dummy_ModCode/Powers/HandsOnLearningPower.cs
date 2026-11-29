@@ -9,6 +9,8 @@ using MegaCrit.Sts2.Core.Runs;
 
 namespace Battle_Dummy_Mod.Battle_Dummy_ModCode.Powers;
 
+/// <summary>Known bug: if multiple players have this power, it multiplies the swaps by players that have this power</summary>
+
 public class HandsOnLearningPower : Battle_Dummy_ModPower
 {
     public override PowerType Type =>
@@ -25,19 +27,24 @@ public class HandsOnLearningPower : Battle_Dummy_ModPower
         List<Player> allies = Owner.CombatState.Players.Where(c => c.Creature.IsAlive).ToList();
         if (player != allies.Last())
             return;
+        MainFile.Logger.Info($"Player turn: {player.NetId}");
         MainFile.Logger.Info("Before triggering swap");
         List<Player> allies1 = new ();
         foreach (Player p in allies)
         {
-            if (p.Creature.HasPower<TradeEvolutionPower>())
+            MainFile.Logger.Info($"Checking player: {p.NetId}");
+            if (p.Creature.HasPower<HandsOnLearningPower>())
             {
                 allies1.Add(p);
+                MainFile.Logger.Info($"Adding player: {p.NetId}");
             }
         }
         foreach (Player swappee in allies1)
         {
+            MainFile.Logger.Info($"Swapping triggering for player {swappee.NetId}");
             if (swappee == player)
             {
+                MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {swappee.NetId}");
                 await SwapCmd.Swap(choiceContext, swappee, Amount, this); //custom code -> SwapCmd.cs
                 MainFile.Logger.Info("Done awaiting Swap player-owner");
             }

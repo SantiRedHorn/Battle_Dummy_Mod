@@ -23,8 +23,8 @@ public class Battle_Dummy_ModCardPool : CustomCardPoolModel
     //Alternatively, leave these values at 1 and provide a custom frame image.
     /*public override Texture2D CustomFrame(CustomCardModel card)
     {
-        //This will attempt to load Battle_Dummy_Mod/images/cards/frame.png
-        return PreloadManager.Cache.GetTexture2D("cards/frame.png".ImagePath());
+        //This will attempt to load Battle_Dummy_Mod/images/dummy_frame.png
+        return PreloadManager.Cache.GetTexture2D("dummy_frame.png".ImagePath());
     }*/
 
     //Color of small card icons

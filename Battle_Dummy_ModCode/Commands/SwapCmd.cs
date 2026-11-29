@@ -32,7 +32,7 @@ public static class SwapCmd
         } //immediately return if not in combat or amount is 0, doing nothing
         
         MainFile.Logger.Info("swap amount is not zero");
-        Debug.Assert(swapper != null, nameof(swapper) + " != null");
+        Debug.Assert(swapper != null);
         ICombatState? combatState = swapper.Creature.CombatState;
         if (combatState == null) return;
         List<Player> allies = combatState.Players.Where(c => c.Creature.IsAlive && //get all living players, including self, that can swap
@@ -146,7 +146,7 @@ public static class SwapCmd
                 {
                     MainFile.Logger.Info($"About to delete {card6}");
                     await CardPileCmd.RemoveFromCombat(card6);
-                    MainFile.Logger.Info($"{playerToSwapWith} deleted {card6}");
+                    MainFile.Logger.Info($"{playerToSwapWith.NetId} deleted {card6}");
                 }
             }
         }
