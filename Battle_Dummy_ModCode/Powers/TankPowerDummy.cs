@@ -1,5 +1,6 @@
 ﻿using Battle_Dummy_Mod.Battle_Dummy_ModCode.Cards;
 using Battle_Dummy_Mod.Battle_Dummy_ModCode.Powers;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -55,5 +56,16 @@ public class TankPowerDummy() : Battle_Dummy_ModPower
         CardPlay? cardPlay)
     {
         return target != Owner || !props.IsPoweredAttack() ? 1M : DynamicVars["DamageIncrease"].BaseValue;
+    }
+    
+    public override async Task AfterSideTurnEnd(
+        PlayerChoiceContext choiceContext,
+        CombatSide side,
+        IEnumerable<Creature> participants)
+    {
+        if (side != CombatSide.Enemy)
+            return;
+        Flash();
+        await PowerCmd.Decrement(this);
     }
 }

@@ -25,7 +25,12 @@ public class Battle_Dummy_Mod : PlaceholderCharacterModel
     public override Color DialogueColor => Color;
     public override VfxColor SpeechBubbleColor => VfxColor.Swamp;
     public override Color MapDrawingColor => Color;
+    public override Color RemoteTargetingLineColor => Color;
+    public override Color RemoteTargetingLineOutline => new("4F1D00");
     public override int StartingHp => 60;
+    
+    public override bool HideFromVanillaCharacterSelect => true;
+    public override bool AllowInVanillaRandomCharacterSelect => true;
     
     //public override bool HideInCompendium => false;
 

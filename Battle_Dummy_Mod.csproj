@@ -70,11 +70,6 @@
         <Folder Include="Battle_Dummy_Mod\scenes\screens\char_select\" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Content Include="MultiplayerScript.ps1" />
-      <Content Include="steam_appid.txt" />
-    </ItemGroup>
-
     <Target Name="CheckDependencyPaths">
         <Error Text=" Slay the Spire 2 data not found at path '$(Sts2DataDir)'" Condition="'$(Sts2DataDir)' == '' or !Exists('$(Sts2DataDir)')" />
     </Target>

@@ -16,9 +16,9 @@ public class Provoke() : Battle_Dummy_ModCard(cost: 1, //1 Energy cost basic ski
 {
     public override bool GainsBlock => true;
     
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(2, ValueProp.Move)]; //Sets the block value to 2
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(3, ValueProp.Move)]; //Sets the block value to 2
 
-    protected override async Task OnPlay( //Gain 2 block twice and intercept attacks for one ally
+    protected override async Task OnPlay( //Gain 3 block twice and intercept attacks for one ally
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {

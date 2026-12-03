@@ -17,9 +17,9 @@ public class ActiveSkull() : Battle_Dummy_ModRelic
     public override RelicRarity Rarity =>
         RelicRarity.Starter;
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)]; //Sets upgrade amount to 2
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(3)]; //Sets upgrade amount to 3
     
-    public override Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player) //Upon starting combat, all players upgrade 2 random cards in their draw pile
+    public override Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player) //Upon starting combat, all players upgrade 3 random cards in their draw pile
     {
         Debug.Assert(player.PlayerCombatState != null);
         if (player.PlayerCombatState.TurnNumber > 1)

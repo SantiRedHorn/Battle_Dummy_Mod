@@ -44,7 +44,7 @@ public class HandsOnLearningPower : Battle_Dummy_ModPower
             await SwapCmd.Swap(choiceContext, thisPlayer, Amount, this); //custom code -> SwapCmd.cs
             MainFile.Logger.Info("Done awaiting Swap player-owner");
         }
-        else //if this player somehow isn't the owner, but is still going to be called... probably dont need it..? but I wouldnt remove it to be safe
+        else 
         {
             MainFile.Logger.Info($"Local id: {RunManager.Instance.NetService.NetId}, chooser: {thisPlayer.NetId}");
             BranchingPlayerChoiceContext swappeeBranch = new BranchingPlayerChoiceContext(RunManager.Instance.NetService.NetId, choiceContext);

@@ -26,7 +26,6 @@ public class CenterOfAttention() : Battle_Dummy_ModCard(2,  //2 Energy cost unco
     {
         Decimal num = await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
         TankPowerDummy? tempTankPower = await PowerCmd.Apply<TankPowerDummy>(choiceContext, Owner.Creature, 1, Owner.Creature, this);
-        TankUndoPower? undoTankPower = await PowerCmd.Apply<TankUndoPower>(choiceContext, Owner.Creature, 1, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()
