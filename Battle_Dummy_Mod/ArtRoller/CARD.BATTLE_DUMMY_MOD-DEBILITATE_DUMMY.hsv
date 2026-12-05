@@ -1,0 +1,42 @@
+{
+  "card_id": "CARD.BATTLE_DUMMY_MOD-DEBILITATE_DUMMY",
+  "portrait_path": "res://images/atlases/card_atlas.sprites/necrobinder/debilitate.tres",
+  "tint": "#ffffff",
+  "hue": 1,
+  "saturation": 1,
+  "value": 1,
+  "gamma": 1,
+  "red": 1,
+  "red_offset": 1,
+  "green": 1,
+  "green_offset": 1,
+  "blue": 1,
+  "blue_offset": 1,
+  "contrast": 1,
+  "selective_1": {
+    "color": "#6a0027",
+    "width": 0.3,
+    "shift": 1,
+    "saturation": 0.42,
+    "brightness": 0.51,
+    "softness": 0.5
+  },
+  "selective_2": {
+    "color": "#fe9008",
+    "width": 0.3,
+    "shift": 0.93,
+    "saturation": 0.34,
+    "brightness": 1,
+    "softness": 0.5
+  },
+  "selective_3": {
+    "color": "#fd4d34",
+    "width": 0.3,
+    "shift": 0.99,
+    "saturation": 0.38,
+    "brightness": 1,
+    "softness": 0.5
+  },
+  "flip_h": false,
+  "flip_v": false
+}

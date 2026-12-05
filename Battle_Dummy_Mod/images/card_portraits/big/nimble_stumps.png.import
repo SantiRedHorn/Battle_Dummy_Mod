@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyblx6oqo1lyl"
-path="res://.godot/imported/anticipate_dummy.png-37690e98d959a2f9dec66d96f50dc6ad.ctex"
+uid="uid://dx5m81urw7ykc"
+path="res://.godot/imported/nimble_stumps.png-a0265b29e9d247f376f60079aec2909a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Battle_Dummy_Mod/images/card_portraits/big/anticipate_dummy.png"
-dest_files=["res://.godot/imported/anticipate_dummy.png-37690e98d959a2f9dec66d96f50dc6ad.ctex"]
+source_file="res://Battle_Dummy_Mod/images/card_portraits/big/nimble_stumps.png"
+dest_files=["res://.godot/imported/nimble_stumps.png-a0265b29e9d247f376f60079aec2909a.ctex"]
 
 [params]
 

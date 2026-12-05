@@ -1,0 +1,42 @@
+{
+  "card_id": "CARD.BATTLE_DUMMY_MOD-INSULT_TO_INJURY",
+  "portrait_path": "res://images/atlases/card_atlas.sprites/necrobinder/sleight_of_flesh.tres",
+  "tint": "#ffffff",
+  "hue": 1,
+  "saturation": 1,
+  "value": 1,
+  "gamma": 1,
+  "red": 1,
+  "red_offset": 1,
+  "green": 1,
+  "green_offset": 1,
+  "blue": 1,
+  "blue_offset": 1,
+  "contrast": 1,
+  "selective_1": {
+    "color": "#a60415",
+    "width": 0.3,
+    "shift": 1.22,
+    "saturation": 1,
+    "brightness": 1,
+    "softness": 0.5
+  },
+  "selective_2": {
+    "color": "#690057",
+    "width": 0.3,
+    "shift": 1.22,
+    "saturation": 1,
+    "brightness": 1,
+    "softness": 0.5
+  },
+  "selective_3": {
+    "color": "#670125",
+    "width": 0.3,
+    "shift": 1.1,
+    "saturation": 1,
+    "brightness": 1,
+    "softness": 0.5
+  },
+  "flip_h": false,
+  "flip_v": false
+}

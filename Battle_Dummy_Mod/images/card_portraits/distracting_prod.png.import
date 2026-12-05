@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1eeb8acixncx"
-path="res://.godot/imported/insult_to_injury.png-05eacf1f62c68882944931542d0f6b0c.ctex"
+uid="uid://b4fsw5mtrq2pp"
+path="res://.godot/imported/distracting_prod.png-7c02bdfbbd3a611a203946ca36369aee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Battle_Dummy_Mod/images/card_portraits/big/insult_to_injury.png"
-dest_files=["res://.godot/imported/insult_to_injury.png-05eacf1f62c68882944931542d0f6b0c.ctex"]
+source_file="res://Battle_Dummy_Mod/images/card_portraits/distracting_prod.png"
+dest_files=["res://.godot/imported/distracting_prod.png-7c02bdfbbd3a611a203946ca36369aee.ctex"]
 
 [params]
 
