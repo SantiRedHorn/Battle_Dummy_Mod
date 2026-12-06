@@ -29,10 +29,7 @@ public class Battle_Dummy_Mod : PlaceholderCharacterModel
     public override Color RemoteTargetingLineOutline => new("4F1D00");
     public override int StartingHp => 60;
     
-    //public override bool HideFromVanillaCharacterSelect => true;
     public override bool AllowInVanillaRandomCharacterSelect => true;
-    
-    //public override bool HideInCompendium => false;
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
