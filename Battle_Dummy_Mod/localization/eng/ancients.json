@@ -1,12 +1,12 @@
 {
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-0r.ancient": "A... dummy? Is this a joke?",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-0r.next": "Answer",
-  "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-1r.char": "I AM HERE TO ADMINISTER [jitter][red]LETHAL HUMILIATION[/jitter][/red].",
+  "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-1r.char": "I AM HERE TO ADMINISTER [jitter][red]LETHAL HUMILIATION[/red][/jitter].",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-1r.next": "Continue",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.0-2r.ancient": "Neow is clearly running out of options.",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-0r.ancient": "It was funny at first, but this is ridiculous.",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-0r.next": "Threaten",
-  "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-1r.char": "PREPARE TO RECEIVE [jitter][red]LETHAL HUMILIATION[/jitter][/red].",
+  "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-1r.char": "PREPARE TO RECEIVE [jitter][red]LETHAL HUMILIATION[/red][/jitter].",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-1r.next": "Continue",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-2r.ancient": "Your entire line should be decommissioned.",
   "THE_ARCHITECT.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-0r.ancient": "I don't have the patience for you today. Begone.",
@@ -23,7 +23,7 @@
   "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-0r.ancient": "[sine]...rise.. again...\n....one.. laden.. with.. ...straw....[/sine]",
   "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-0.ancient": "[sine]...I.. can’t... ..make...\n...you.. real....[/sine]",
   "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-0.next": "Respond",
-  "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.char": "FLESH IS WEAK. WOOD IS OPTIMAL FOR ADMINISTERING [jitter][red]LETHAL HUMILIATION[/jitter][/red].",
+  "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.char": "FLESH IS WEAK. WOOD IS OPTIMAL FOR ADMINISTERING [jitter][red]LETHAL HUMILIATION[/red][/jitter].",
   "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.next": "Continue",
   "NEOW.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-2.ancient": "[sine]...understood....[/sine]",
   
@@ -65,7 +65,7 @@
   "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.1-0r.ancient": "Back again? Prepared to sign a few contracts?",
   "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-0.ancient": "Bring me the Architect’s head and I will make you [red][jitter]unfathomably powerful[/jitter][/red].",
   "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-0.next": "Reply",
-  "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.char": "MY POWER IS ALREADY [red][jitter]LETHAL[/red][/jitter]. YOURS IS UNNECESSARY",
+  "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.char": "MY POWER IS ALREADY [red][jitter]LETHAL[/jitter][/red]. YOURS IS UNNECESSARY",
   "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-1.next": "Continue",
   "VAKUU.talk.BATTLE_DUMMY_MOD-BATTLE_DUMMY_MOD.2-2.ancient": "You prideful bundle of straw... [jitter]Don't test me[/jitter]."
 }
